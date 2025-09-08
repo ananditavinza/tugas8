@@ -21,9 +21,11 @@ if (isset($_POST['tampil'])) {
 <html>
 <head>
 <style>
-    .calc { width: 200px; margin: auto; }
-    input[type=text] { width: 100%; height: 40px; text-align: right; margin-bottom: 10px; }
-    .btn { width: 45px; height: 40px; margin: 2px; }
+    body { background: #ffe6f2; font-family: Arial; }
+    .calc { width: 220px; margin: 50px auto; padding: 20px; background: white; border-radius: 20px; box-shadow: 0 4px 10px rgba(0,0,0,0.2); }
+    input[type=text] { width: 100%; height: 50px; text-align: right; margin-bottom: 15px; font-size: 20px; border-radius: 10px; border: 2px solid #ff99cc; padding: 5px; }
+    .btn { width: 45px; height: 45px; margin: 4px; border-radius: 50%; border: none; background: #ff99cc; color: white; font-size: 18px; cursor: pointer; }
+    .btn:hover { background: #ff66b2; }
 </style>
 </head>
 <body>
